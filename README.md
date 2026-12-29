@@ -2,7 +2,7 @@
 
 Build a clean, mobile-responsive web application called "MED GUIDE" — a conversational, human-like Smart Clinic Intake Chatbot and Prescription Sheet Generator
 
-# Made by ANAS ,NIKHIL,SARTHAK,AADEE & NANDINI
+# Made by ANAS
 
 
 
